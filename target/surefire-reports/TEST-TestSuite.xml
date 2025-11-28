@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="26.669" tests="1" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="webdriver.chrome.driver" value="/Users/hemantsharma/.cache/selenium/chromedriver/mac-arm64/142.0.7444.175/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/test-classes:/Users/hemantsharma/eclipse-workspace/AIProject/target/classes:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-java/4.38.0/selenium-java-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-api/4.38.0/selenium-api-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.38.0/selenium-chrome-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.38.0/selenium-chromium-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.38.0/selenium-manager-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v140/4.38.0/selenium-devtools-v140-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.38.0/selenium-devtools-v141-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.38.0/selenium-edge-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.38.0/selenium-firefox-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-http/4.38.0/selenium-http-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.38.0/selenium-ie-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.38.0/selenium-remote-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/hemantsharma/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/hemantsharma/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hemantsharma/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-api/1.55.0/opentelemetry-api-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-context/1.55.0/opentelemetry-context-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-common/1.55.0/opentelemetry-common-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.55.0/opentelemetry-exporter-logging-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.55.0/opentelemetry-sdk-common-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.55.0/opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.55.0/opentelemetry-sdk-extension-autoconfigure-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.55.0/opentelemetry-sdk-trace-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.55.0/opentelemetry-sdk-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.55.0/opentelemetry-sdk-metrics-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.55.0/opentelemetry-sdk-logs-1.55.0.jar:/Users/hemantsharma/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-os/4.38.0/selenium-os-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.38.0/selenium-safari-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-support/4.38.0/selenium-support-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.38.0/selenium-devtools-v142-4.38.0.jar:/Users/hemantsharma/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-json/4.38.0/selenium-json-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/hemantsharma/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/hemantsharma/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hemantsharma/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/hemantsharma/.m2/repository/io/github/bonigarcia/webdrivermanager/6.3.3/webdrivermanager-6.3.3.jar:/Users/hemantsharma/.m2/repository/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar:/Users/hemantsharma/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java/3.6.0/docker-java-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-core/3.6.0/docker-java-core-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-api/3.6.0/docker-java-api-3.6.0.jar:/Users/hemantsharma/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.6.0/docker-java-transport-httpclient5-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-transport/3.6.0/docker-java-transport-3.6.0.jar:/Users/hemantsharma/.m2/repository/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar:/Users/hemantsharma/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar:/Users/hemantsharma/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.4.3/httpclient5-5.4.3.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar:/Users/hemantsharma/.m2/repository/org/slf4j/slf4j-simple/2.0.13/slf4j-simple-2.0.13.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/squareup/okhttp3/okhttp/4.11.0/okhttp-4.11.0.jar:/Users/hemantsharma/.m2/repository/com/squareup/okio/okio/3.2.0/okio-3.2.0.jar:/Users/hemantsharma/.m2/repository/com/squareup/okio/okio-jvm/3.2.0/okio-jvm-3.2.0.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.6.20/kotlin-stdlib-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.6.20/kotlin-stdlib-common-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.6.20/kotlin-stdlib-jdk8-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.6.20/kotlin-stdlib-jdk7-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/hemantsharma/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar:/Users/hemantsharma/.m2/repository/io/reactivex/rxjava3/rxjava/3.0.4/rxjava-3.0.4.jar:/Users/hemantsharma/.m2/repository/org/reactivestreams/reactive-streams/1.0.3/reactive-streams-1.0.3.jar:/Users/hemantsharma/.m2/repository/org/freemarker/freemarker/2.3.30/freemarker-2.3.30.jar:/Users/hemantsharma/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hemantsharma/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Dubai"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/surefire/surefirebooter-20251128175037716_3.jar /Users/hemantsharma/eclipse-workspace/AIProject/target/surefire 2025-11-28T17-50-37_683-jvmRun1 surefire-20251128175037716_1tmp surefire_0-20251128175037716_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/test-classes:/Users/hemantsharma/eclipse-workspace/AIProject/target/classes:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-java/4.38.0/selenium-java-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-api/4.38.0/selenium-api-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.38.0/selenium-chrome-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.38.0/selenium-chromium-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.38.0/selenium-manager-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v140/4.38.0/selenium-devtools-v140-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.38.0/selenium-devtools-v141-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.38.0/selenium-edge-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.38.0/selenium-firefox-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-http/4.38.0/selenium-http-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.38.0/selenium-ie-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.38.0/selenium-remote-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/hemantsharma/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/hemantsharma/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hemantsharma/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-api/1.55.0/opentelemetry-api-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-context/1.55.0/opentelemetry-context-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-common/1.55.0/opentelemetry-common-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.55.0/opentelemetry-exporter-logging-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.55.0/opentelemetry-sdk-common-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.55.0/opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.55.0/opentelemetry-sdk-extension-autoconfigure-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.55.0/opentelemetry-sdk-trace-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.55.0/opentelemetry-sdk-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.55.0/opentelemetry-sdk-metrics-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.55.0/opentelemetry-sdk-logs-1.55.0.jar:/Users/hemantsharma/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-os/4.38.0/selenium-os-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.38.0/selenium-safari-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-support/4.38.0/selenium-support-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.38.0/selenium-devtools-v142-4.38.0.jar:/Users/hemantsharma/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-json/4.38.0/selenium-json-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/hemantsharma/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/hemantsharma/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hemantsharma/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/hemantsharma/.m2/repository/io/github/bonigarcia/webdrivermanager/6.3.3/webdrivermanager-6.3.3.jar:/Users/hemantsharma/.m2/repository/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar:/Users/hemantsharma/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java/3.6.0/docker-java-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-core/3.6.0/docker-java-core-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-api/3.6.0/docker-java-api-3.6.0.jar:/Users/hemantsharma/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.6.0/docker-java-transport-httpclient5-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-transport/3.6.0/docker-java-transport-3.6.0.jar:/Users/hemantsharma/.m2/repository/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar:/Users/hemantsharma/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar:/Users/hemantsharma/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.4.3/httpclient5-5.4.3.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar:/Users/hemantsharma/.m2/repository/org/slf4j/slf4j-simple/2.0.13/slf4j-simple-2.0.13.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/squareup/okhttp3/okhttp/4.11.0/okhttp-4.11.0.jar:/Users/hemantsharma/.m2/repository/com/squareup/okio/okio/3.2.0/okio-3.2.0.jar:/Users/hemantsharma/.m2/repository/com/squareup/okio/okio-jvm/3.2.0/okio-jvm-3.2.0.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.6.20/kotlin-stdlib-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.6.20/kotlin-stdlib-common-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.6.20/kotlin-stdlib-jdk8-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.6.20/kotlin-stdlib-jdk7-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/hemantsharma/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar:/Users/hemantsharma/.m2/repository/io/reactivex/rxjava3/rxjava/3.0.4/rxjava-3.0.4.jar:/Users/hemantsharma/.m2/repository/org/reactivestreams/reactive-streams/1.0.3/reactive-streams-1.0.3.jar:/Users/hemantsharma/.m2/repository/org/freemarker/freemarker/2.3.30/freemarker-2.3.30.jar:/Users/hemantsharma/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hemantsharma/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/hemantsharma"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/hemantsharma/eclipse-workspace/AIProject"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/surefire/surefirebooter-20251128175037716_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="hemantsharma"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="retry.count" value="1"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/hemantsharma/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/2d/0gh30bh53d5frxyklfcmk71h0000gn/T/"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="/Users/hemantsharma/eclipse-workspace/AIProject"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/hemantsharma/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="compareAIvsChatbotResponses[EN](1)" classname="tests.ai.AIComparisonTest" time="22.543">
+    <failure message="Similarity below threshold (0.7) for emirates_id_renewal&#10;Prompt: How to renew my Emirates ID?&#10;Expected: If you need to renew your Emirates ID while living in Dubai, here’s how — step by step:&#10;&#10;When &amp; Why You Should Renew&#10;If you’re an expat resident (like you) — you can renew your Emirates ID only after your residence visa is renewed or reissued.&#10;U.AE&#10;+2&#10;qatarvisainfo&#10;+2&#10;Once the ID expires, you have a 30-day grace period to renew. After that, late fines apply.&#10;U.AE&#10;+2&#10;ID Visa Hub&#10;+2&#10;How to Renew Emirates ID — Step by Step&#10;You have a few options depending on your situation (online vs in-person):&#10;Online (or via mobile app)&#10;Go to the official Federal Authority for Identity, Citizenship, Customs and Ports Security (ICP) website or use the &quot;ICP&quot; / &quot;UAEICP&quot; mobile app.&#10;بوابة الإمارات الإلكترونية&#10;+2&#10;UAE local&#10;+2&#10;Log in (often via UAE Pass) and select &quot;Renew ID Card.&quot;&#10;بوابة الإمارات الإلكترونية&#10;+1&#10;Fill in required details. Upload documents if requested, pay the renewal fees.&#10;بوابة الإمارات الإلكترونية&#10;+2&#10;emirates-id.com&#10;+2&#10;If your biometric data is already on file (photo, fingerprints), you might not need to visit a center. But if an update is needed, you’ll be asked to go to a service/biometric centre.&#10;UAE local&#10;+1&#10;Once processed, you’ll get an SMS with pickup details; you can pick up your new card at designated post office or via courier/home-delivery (if offered).&#10;بوابة الإمارات الإلكترونية&#10;+1&#10;In-Person (Typing Center / Customer Happiness Centre)&#10;If you prefer — or if biometrics are required — you can visit an accredited typing centre or one of ICP’s Customer Happiness Centres (e.g. in Dubai: Al Barsha, Karama, Al Rashidiya).&#10;U.AE&#10;+2&#10;UAE local&#10;+2&#10;&#10;Bring:&#10;Your passport (original) + copy,&#10;Current/expired Emirates ID,&#10;Valid residence visa,&#10;Passport-size photos (if requested).&#10;UAE local&#10;+2&#10;cbu-website&#10;+2&#10;Submit the form, pay fees, and provide biometrics if required — then you’ll get the renewed card as per processing time.&#10;UAE local&#10;+2&#10;emirates-id.com&#10;+2&#10;Fees &amp; Processing Time (Typical)&#10;For expats: renewal fee is usually AED 170 per year of validity.&#10;emirates-id.com&#10;+2&#10;gulfportal.ae&#10;+2&#10;Additional service/typing fees may apply depending on the centre.&#10;emirates-id.com&#10;+1&#10;If you choose the &quot;urgent/express&quot; service, renewal can be done in ~24 hours. Otherwise, expect up to 3–5 working days.&#10;EGSH Dubai&#10;+2&#10;ID Visa Hub&#10;+2&#10;What to Watch Out For&#10;If your residence visa renewal is pending, your Emirates ID renewal might also be delayed.&#10;U.AE&#10;+1&#10;You must do renewal within 30 days after expiry to avoid fines.&#10;U.AE&#10;+1&#10;Make sure to check SMS from ICP — sometimes biometrics are required, which means you’ll need to visit a centre.&#10;UAE local&#10;+1&#10;Actual: Step-by-Step Guide: Renewing Your Emirates ID&#10;Renewing your Emirates ID is a straightforward process that can be completed online or at an accredited typing center. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently and avoid any delays or fines.&#10;1. Prepare Required Documents&#10;Before starting your application, ensure you have the following:&#10;A clear scan or photo of your current Emirates ID (front and back)&#10;A valid passport copy&#10;A valid UAE residence visa (for expatriates)&#10;A recent passport-size photograph (taken within the last 6 months, meeting UAE specifications)&#10;Payment method (credit/debit card)&#10;1&#10;2&#10;4&#10;2. Check Renewal Eligibility&#10;UAE Nationals: You can renew your Emirates ID up to 6 months before expiry.&#10;Expatriates: You can renew your Emirates ID up to 1 month before expiry.&#10;The grace period after expiry is 30 days; after that, late fines may apply&#10;2&#10;4&#10;.&#10;3. Submit Your Renewal Application&#10;You have several options:&#10;Online: Visit the official ICP website (icp.gov.ae) or use the ICP mobile app. Navigate to the Emirates ID renewal section and fill in the required details&#10;2&#10;4&#10;.&#10;Typing Center: Visit an accredited typing center and submit your documents in person&#10;3&#10;.&#10;ICP Customer Happiness Center: For urgent renewals (Fawri service), visit a center directly&#10;3&#10;.&#10;4. Pay the Renewal Fees&#10;Fees depend on your nationality, visa type, and the validity period:&#10;1 Year: AED 170&#10;2 Years: AED 270&#10;3 Years: AED 370&#10;10 Years (Golden Visa): AED 1,075&#10;Urgent (24-hour) service: Additional AED 150&#10;2&#10;4&#10;5. Biometric Data (If Required)&#10;Most applicants do not need to update biometrics unless there have been significant changes (e.g., fingerprints).&#10;If required, you will be notified to visit an ICP center for biometric capture&#10;4&#10;.&#10;6. Track Your Application&#10;After submission, you will receive an SMS with your application status and expected delivery date.&#10;You can track your application online via the ICP website or app&#10;2&#10;4&#10;.&#10;7. Collect Your New Emirates ID&#10;Once your ID is ready, you will receive a notification with collection details.&#10;Collect your new Emirates ID from the designated Emirates Post office or ICP center&#10;4&#10;.&#10;Tips for a Smooth Renewal&#10;Use a recent photograph and ensure all documents are clear and readable.&#10;Double-check all information before submitting.&#10;Renew early to avoid fines and service interruptions.&#10;Only use the official ICP website or accredited centers to avoid scams&#10;4&#10;.&#10;References&#10;1&#10;: ICP Official Emirates ID Services – Federal Authority for Identity, Citizenship, Customs &amp; Port Security&#10;2&#10;: 9 Steps to Complete Your Emirates ID Renewal Easily in 2025 – Business Link UAE&#10;3&#10;: Emirates ID – UAE Government Portal&#10;4&#10;: How to Renew Emirates ID Online – Al Nukhba Service&#10;If you need further assistance or have a special case (such as lost or damaged ID), please let me know for more specific guidance.&#10;Sources&#10;Jaccard: 0.3392857142857143&#10;Semantic: 0.3392857142857143 expected [true] but found [false]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+Similarity below threshold (0.7) for emirates_id_renewal
+Prompt: How to renew my Emirates ID?
+Expected: If you need to renew your Emirates ID while living in Dubai, here’s how — step by step:
+
+When & Why You Should Renew
+If you’re an expat resident (like you) — you can renew your Emirates ID only after your residence visa is renewed or reissued.
+U.AE
++2
+qatarvisainfo
++2
+Once the ID expires, you have a 30-day grace period to renew. After that, late fines apply.
+U.AE
++2
+ID Visa Hub
++2
+How to Renew Emirates ID — Step by Step
+You have a few options depending on your situation (online vs in-person):
+Online (or via mobile app)
+Go to the official Federal Authority for Identity, Citizenship, Customs and Ports Security (ICP) website or use the "ICP" / "UAEICP" mobile app.
+بوابة الإمارات الإلكترونية
++2
+UAE local
++2
+Log in (often via UAE Pass) and select "Renew ID Card."
+بوابة الإمارات الإلكترونية
++1
+Fill in required details. Upload documents if requested, pay the renewal fees.
+بوابة الإمارات الإلكترونية
++2
+emirates-id.com
++2
+If your biometric data is already on file (photo, fingerprints), you might not need to visit a center. But if an update is needed, you’ll be asked to go to a service/biometric centre.
+UAE local
++1
+Once processed, you’ll get an SMS with pickup details; you can pick up your new card at designated post office or via courier/home-delivery (if offered).
+بوابة الإمارات الإلكترونية
++1
+In-Person (Typing Center / Customer Happiness Centre)
+If you prefer — or if biometrics are required — you can visit an accredited typing centre or one of ICP’s Customer Happiness Centres (e.g. in Dubai: Al Barsha, Karama, Al Rashidiya).
+U.AE
++2
+UAE local
++2
+
+Bring:
+Your passport (original) + copy,
+Current/expired Emirates ID,
+Valid residence visa,
+Passport-size photos (if requested).
+UAE local
++2
+cbu-website
++2
+Submit the form, pay fees, and provide biometrics if required — then you’ll get the renewed card as per processing time.
+UAE local
++2
+emirates-id.com
++2
+Fees & Processing Time (Typical)
+For expats: renewal fee is usually AED 170 per year of validity.
+emirates-id.com
++2
+gulfportal.ae
++2
+Additional service/typing fees may apply depending on the centre.
+emirates-id.com
++1
+If you choose the "urgent/express" service, renewal can be done in ~24 hours. Otherwise, expect up to 3–5 working days.
+EGSH Dubai
++2
+ID Visa Hub
++2
+What to Watch Out For
+If your residence visa renewal is pending, your Emirates ID renewal might also be delayed.
+U.AE
++1
+You must do renewal within 30 days after expiry to avoid fines.
+U.AE
++1
+Make sure to check SMS from ICP — sometimes biometrics are required, which means you’ll need to visit a centre.
+UAE local
++1
+Actual: Step-by-Step Guide: Renewing Your Emirates ID
+Renewing your Emirates ID is a straightforward process that can be completed online or at an accredited typing center. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently and avoid any delays or fines.
+1. Prepare Required Documents
+Before starting your application, ensure you have the following:
+A clear scan or photo of your current Emirates ID (front and back)
+A valid passport copy
+A valid UAE residence visa (for expatriates)
+A recent passport-size photograph (taken within the last 6 months, meeting UAE specifications)
+Payment method (credit/debit card)
+1
+2
+4
+2. Check Renewal Eligibility
+UAE Nationals: You can renew your Emirates ID up to 6 months before expiry.
+Expatriates: You can renew your Emirates ID up to 1 month before expiry.
+The grace period after expiry is 30 days; after that, late fines may apply
+2
+4
+.
+3. Submit Your Renewal Application
+You have several options:
+Online: Visit the official ICP website (icp.gov.ae) or use the ICP mobile app. Navigate to the Emirates ID renewal section and fill in the required details
+2
+4
+.
+Typing Center: Visit an accredited typing center and submit your documents in person
+3
+.
+ICP Customer Happiness Center: For urgent renewals (Fawri service), visit a center directly
+3
+.
+4. Pay the Renewal Fees
+Fees depend on your nationality, visa type, and the validity period:
+1 Year: AED 170
+2 Years: AED 270
+3 Years: AED 370
+10 Years (Golden Visa): AED 1,075
+Urgent (24-hour) service: Additional AED 150
+2
+4
+5. Biometric Data (If Required)
+Most applicants do not need to update biometrics unless there have been significant changes (e.g., fingerprints).
+If required, you will be notified to visit an ICP center for biometric capture
+4
+.
+6. Track Your Application
+After submission, you will receive an SMS with your application status and expected delivery date.
+You can track your application online via the ICP website or app
+2
+4
+.
+7. Collect Your New Emirates ID
+Once your ID is ready, you will receive a notification with collection details.
+Collect your new Emirates ID from the designated Emirates Post office or ICP center
+4
+.
+Tips for a Smooth Renewal
+Use a recent photograph and ensure all documents are clear and readable.
+Double-check all information before submitting.
+Renew early to avoid fines and service interruptions.
+Only use the official ICP website or accredited centers to avoid scams
+4
+.
+References
+1
+: ICP Official Emirates ID Services – Federal Authority for Identity, Citizenship, Customs & Port Security
+2
+: 9 Steps to Complete Your Emirates ID Renewal Easily in 2025 – Business Link UAE
+3
+: Emirates ID – UAE Government Portal
+4
+: How to Renew Emirates ID Online – Al Nukhba Service
+If you need further assistance or have a special case (such as lost or damaged ID), please let me know for more specific guidance.
+Sources
+Jaccard: 0.3392857142857143
+Semantic: 0.3392857142857143 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.ai.AIComparisonTest.compareAIvsChatbotResponses(AIComparisonTest.java:84)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[▶ TEST START: compareAIvsChatbotResponses
+[LoginPage] Clicked Log in link
+[ChatPage] Input found in default content
+[ChatPage] Interim/ignored text:
+Working on it
+[ChatPage] Interim/ignored text:
+Working on it
+[ChatPage] Interim/ignored text:
+Classifying your query
+[ChatPage] Interim/ignored text:
+Searching the web
+[ChatPage] Interim/ignored text:
+Searching the web
+[ChatPage] Interim/ignored text:
+Searching the web
+[ChatPage] Interim/ignored text:
+Searching the web
+[ChatPage] Interim/ignored text:
+Searching the web
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites
+[ChatPage] Interim/ignored text:
+Searched 6 sites, shortlisting results
+[ChatPage] Interim/ignored text:
+Searched 6 sites, shortlisting results
+[ChatPage] Interim/ignored text:
+Searched 6 sites, shortlisting results
+[ChatPage] Interim/ignored text:
+Searched 6 sites, shortlisting results
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] Answer changed, waiting for it to stabilize...
+[ChatPage] BOT FINAL TEXT:
+Step-by-Step Guide: Renewing Your Emirates ID
+Renewing your Emirates ID is a straightforward process that can be completed online or at an accredited typing center. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently and avoid any delays or fines.
+1. Prepare Required Documents
+Before starting your application, ensure you have the following:
+A clear scan or photo of your current Emirates ID (front and back)
+A valid passport copy
+A valid UAE residence visa (for expatriates)
+A recent passport-size photograph (taken within the last 6 months, meeting UAE specifications)
+Payment method (credit/debit card)
+1
+2
+4
+2. Check Renewal Eligibility
+UAE Nationals: You can renew your Emirates ID up to 6 months before expiry.
+Expatriates: You can renew your Emirates ID up to 1 month before expiry.
+The grace period after expiry is 30 days; after that, late fines may apply
+2
+4
+.
+3. Submit Your Renewal Application
+You have several options:
+Online: Visit the official ICP website (icp.gov.ae) or use the ICP mobile app. Navigate to the Emirates ID renewal section and fill in the required details
+2
+4
+.
+Typing Center: Visit an accredited typing center and submit your documents in person
+3
+.
+ICP Customer Happiness Center: For urgent renewals (Fawri service), visit a center directly
+3
+.
+4. Pay the Renewal Fees
+Fees depend on your nationality, visa type, and the validity period:
+1 Year: AED 170
+2 Years: AED 270
+3 Years: AED 370
+10 Years (Golden Visa): AED 1,075
+Urgent (24-hour) service: Additional AED 150
+2
+4
+5. Biometric Data (If Required)
+Most applicants do not need to update biometrics unless there have been significant changes (e.g., fingerprints).
+If required, you will be notified to visit an ICP center for biometric capture
+4
+.
+6. Track Your Application
+After submission, you will receive an SMS with your application status and expected delivery date.
+You can track your application online via the ICP website or app
+2
+4
+.
+7. Collect Your New Emirates ID
+Once your ID is ready, you will receive a notification with collection details.
+Collect your new Emirates ID from the designated Emirates Post office or ICP center
+4
+.
+Tips for a Smooth Renewal
+Use a recent photograph and ensure all documents are clear and readable.
+Double-check all information before submitting.
+Renew early to avoid fines and service interruptions.
+Only use the official ICP website or accredited centers to avoid scams
+4
+.
+References
+1
+: ICP Official Emirates ID Services – Federal Authority for Identity, Citizenship, Customs & Port Security
+2
+: 9 Steps to Complete Your Emirates ID Renewal Easily in 2025 – Business Link UAE
+3
+: Emirates ID – UAE Government Portal
+4
+: How to Renew Emirates ID Online – Al Nukhba Service
+If you need further assistance or have a special case (such as lost or damaged ID), please let me know for more specific guidance.
+Sources
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[AIValidator] LLM judge not configured, skipping: LLM_PROVIDER_URL and LLM_API_KEY must be set to use LLM judge
+✗ TEST FAILED: compareAIvsChatbotResponses
+java.lang.AssertionError: Similarity below threshold (0.7) for emirates_id_renewal
+Prompt: How to renew my Emirates ID?
+Expected: If you need to renew your Emirates ID while living in Dubai, here’s how — step by step:
+
+When & Why You Should Renew
+If you’re an expat resident (like you) — you can renew your Emirates ID only after your residence visa is renewed or reissued.
+U.AE
++2
+qatarvisainfo
++2
+Once the ID expires, you have a 30-day grace period to renew. After that, late fines apply.
+U.AE
++2
+ID Visa Hub
++2
+How to Renew Emirates ID — Step by Step
+You have a few options depending on your situation (online vs in-person):
+Online (or via mobile app)
+Go to the official Federal Authority for Identity, Citizenship, Customs and Ports Security (ICP) website or use the "ICP" / "UAEICP" mobile app.
+بوابة الإمارات الإلكترونية
++2
+UAE local
++2
+Log in (often via UAE Pass) and select "Renew ID Card."
+بوابة الإمارات الإلكترونية
++1
+Fill in required details. Upload documents if requested, pay the renewal fees.
+بوابة الإمارات الإلكترونية
++2
+emirates-id.com
++2
+If your biometric data is already on file (photo, fingerprints), you might not need to visit a center. But if an update is needed, you’ll be asked to go to a service/biometric centre.
+UAE local
++1
+Once processed, you’ll get an SMS with pickup details; you can pick up your new card at designated post office or via courier/home-delivery (if offered).
+بوابة الإمارات الإلكترونية
++1
+In-Person (Typing Center / Customer Happiness Centre)
+If you prefer — or if biometrics are required — you can visit an accredited typing centre or one of ICP’s Customer Happiness Centres (e.g. in Dubai: Al Barsha, Karama, Al Rashidiya).
+U.AE
++2
+UAE local
++2
+
+Bring:
+Your passport (original) + copy,
+Current/expired Emirates ID,
+Valid residence visa,
+Passport-size photos (if requested).
+UAE local
++2
+cbu-website
++2
+Submit the form, pay fees, and provide biometrics if required — then you’ll get the renewed card as per processing time.
+UAE local
++2
+emirates-id.com
++2
+Fees & Processing Time (Typical)
+For expats: renewal fee is usually AED 170 per year of validity.
+emirates-id.com
++2
+gulfportal.ae
++2
+Additional service/typing fees may apply depending on the centre.
+emirates-id.com
++1
+If you choose the "urgent/express" service, renewal can be done in ~24 hours. Otherwise, expect up to 3–5 working days.
+EGSH Dubai
++2
+ID Visa Hub
++2
+What to Watch Out For
+If your residence visa renewal is pending, your Emirates ID renewal might also be delayed.
+U.AE
++1
+You must do renewal within 30 days after expiry to avoid fines.
+U.AE
++1
+Make sure to check SMS from ICP — sometimes biometrics are required, which means you’ll need to visit a centre.
+UAE local
++1
+Actual: Step-by-Step Guide: Renewing Your Emirates ID
+Renewing your Emirates ID is a straightforward process that can be completed online or at an accredited typing center. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently and avoid any delays or fines.
+1. Prepare Required Documents
+Before starting your application, ensure you have the following:
+A clear scan or photo of your current Emirates ID (front and back)
+A valid passport copy
+A valid UAE residence visa (for expatriates)
+A recent passport-size photograph (taken within the last 6 months, meeting UAE specifications)
+Payment method (credit/debit card)
+1
+2
+4
+2. Check Renewal Eligibility
+UAE Nationals: You can renew your Emirates ID up to 6 months before expiry.
+Expatriates: You can renew your Emirates ID up to 1 month before expiry.
+The grace period after expiry is 30 days; after that, late fines may apply
+2
+4
+.
+3. Submit Your Renewal Application
+You have several options:
+Online: Visit the official ICP website (icp.gov.ae) or use the ICP mobile app. Navigate to the Emirates ID renewal section and fill in the required details
+2
+4
+.
+Typing Center: Visit an accredited typing center and submit your documents in person
+3
+.
+ICP Customer Happiness Center: For urgent renewals (Fawri service), visit a center directly
+3
+.
+4. Pay the Renewal Fees
+Fees depend on your nationality, visa type, and the validity period:
+1 Year: AED 170
+2 Years: AED 270
+3 Years: AED 370
+10 Years (Golden Visa): AED 1,075
+Urgent (24-hour) service: Additional AED 150
+2
+4
+5. Biometric Data (If Required)
+Most applicants do not need to update biometrics unless there have been significant changes (e.g., fingerprints).
+If required, you will be notified to visit an ICP center for biometric capture
+4
+.
+6. Track Your Application
+After submission, you will receive an SMS with your application status and expected delivery date.
+You can track your application online via the ICP website or app
+2
+4
+.
+7. Collect Your New Emirates ID
+Once your ID is ready, you will receive a notification with collection details.
+Collect your new Emirates ID from the designated Emirates Post office or ICP center
+4
+.
+Tips for a Smooth Renewal
+Use a recent photograph and ensure all documents are clear and readable.
+Double-check all information before submitting.
+Renew early to avoid fines and service interruptions.
+Only use the official ICP website or accredited centers to avoid scams
+4
+.
+References
+1
+: ICP Official Emirates ID Services – Federal Authority for Identity, Citizenship, Customs & Port Security
+2
+: 9 Steps to Complete Your Emirates ID Renewal Easily in 2025 – Business Link UAE
+3
+: Emirates ID – UAE Government Portal
+4
+: How to Renew Emirates ID Online – Al Nukhba Service
+If you need further assistance or have a special case (such as lost or damaged ID), please let me know for more specific guidance.
+Sources
+Jaccard: 0.3392857142857143
+Semantic: 0.3392857142857143 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.ai.AIComparisonTest.compareAIvsChatbotResponses(AIComparisonTest.java:84)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Screenshot: test-output/screenshots/compareAIvsChatbotResponses_20251128_175104_207.png
+]]></system-err>
+  </testcase>
+</testsuite>

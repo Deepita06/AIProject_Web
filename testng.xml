@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="UAskSuite" verbose="1">
+  <listeners>
+    <listener class-name="listeners.TestListener"/>
+    <listener class-name="listeners.RetryTransformer"/>
+  </listeners>
+
+  <parameter name="language" value="EN" />
+  <parameter name="baseUrl" value="https://govgpt.sandbox.dge.gov.ae/" />
+  <test name="AI vs Chatbot Comparison">
+    <classes>
+      <class name="tests.ai.AIComparisonTest" />
+    </classes>
+  </test>
+</suite>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-UAskSuite" class="navigator-link">
+              <span class="suite-name border-failed">UAskSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-UAskSuite" class="navigator-link ">
+                    <span>testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-UAskSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-UAskSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-UAskSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-UAskSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-UAskSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-UAskSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">1 method, 1 failed,   </span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-UAskSuite" class="hide-methods failed suite-UAskSuite"> (hide)</a> <!-- hide-methods failed suite-UAskSuite -->
+                      <a href="#" panel-name="suite-UAskSuite" class="show-methods failed suite-UAskSuite"> (show)</a> <!-- show-methods failed suite-UAskSuite -->
+                    </span>
+                    <div class="method-list-content failed suite-UAskSuite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UAskSuite" title="tests.ai.AIComparisonTest" class="method navigator-link" hash-for-method="compareAIvsChatbotResponses(EN)">compareAIvsChatbotResponses(EN)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-UAskSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-UAskSuite" class="panel UAskSuite">
+          <div class="suite-UAskSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.ai.AIComparisonTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="compareAIvsChatbotResponses(EN)">
+                  </a> <!-- compareAIvsChatbotResponses(EN) -->
+                  <span class="method-name">compareAIvsChatbotResponses</span>
+                  <span class="parameters">(EN)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Similarity below threshold (0.7) for emirates_id_renewal
+Prompt: How to renew my Emirates ID?
+Expected: If you need to renew your Emirates ID while living in Dubai, here’s how — step by step:
+
+When &amp; Why You Should Renew
+If you’re an expat resident (like you) — you can renew your Emirates ID only after your residence visa is renewed or reissued.
+U.AE
++2
+qatarvisainfo
++2
+Once the ID expires, you have a 30-day grace period to renew. After that, late fines apply.
+U.AE
++2
+ID Visa Hub
++2
+How to Renew Emirates ID — Step by Step
+You have a few options depending on your situation (online vs in-person):
+Online (or via mobile app)
+Go to the official Federal Authority for Identity, Citizenship, Customs and Ports Security (ICP) website or use the &quot;ICP&quot; / &quot;UAEICP&quot; mobile app.
+بوابة الإمارات الإلكترونية
++2
+UAE local
++2
+Log in (often via UAE Pass) and select &quot;Renew ID Card.&quot;
+بوابة الإمارات الإلكترونية
++1
+Fill in required details. Upload documents if requested, pay the renewal fees.
+بوابة الإمارات الإلكترونية
++2
+emirates-id.com
++2
+If your biometric data is already on file (photo, fingerprints), you might not need to visit a center. But if an update is needed, you’ll be asked to go to a service/biometric centre.
+UAE local
++1
+Once processed, you’ll get an SMS with pickup details; you can pick up your new card at designated post office or via courier/home-delivery (if offered).
+بوابة الإمارات الإلكترونية
++1
+In-Person (Typing Center / Customer Happiness Centre)
+If you prefer — or if biometrics are required — you can visit an accredited typing centre or one of ICP’s Customer Happiness Centres (e.g. in Dubai: Al Barsha, Karama, Al Rashidiya).
+U.AE
++2
+UAE local
++2
+
+Bring:
+Your passport (original) + copy,
+Current/expired Emirates ID,
+Valid residence visa,
+Passport-size photos (if requested).
+UAE local
++2
+cbu-website
++2
+Submit the form, pay fees, and provide biometrics if required — then you’ll get the renewed card as per processing time.
+UAE local
++2
+emirates-id.com
++2
+Fees &amp; Processing Time (Typical)
+For expats: renewal fee is usually AED 170 per year of validity.
+emirates-id.com
++2
+gulfportal.ae
++2
+Additional service/typing fees may apply depending on the centre.
+emirates-id.com
++1
+If you choose the &quot;urgent/express&quot; service, renewal can be done in ~24 hours. Otherwise, expect up to 3–5 working days.
+EGSH Dubai
++2
+ID Visa Hub
++2
+What to Watch Out For
+If your residence visa renewal is pending, your Emirates ID renewal might also be delayed.
+U.AE
++1
+You must do renewal within 30 days after expiry to avoid fines.
+U.AE
++1
+Make sure to check SMS from ICP — sometimes biometrics are required, which means you’ll need to visit a centre.
+UAE local
++1
+Actual: Step-by-Step Guide: Renewing Your Emirates ID
+Renewing your Emirates ID is a straightforward process that can be completed online or at an accredited typing center. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently and avoid any delays or fines.
+1. Prepare Required Documents
+Before starting your application, ensure you have the following:
+A clear scan or photo of your current Emirates ID (front and back)
+A valid passport copy
+A valid UAE residence visa (for expatriates)
+A recent passport-size photograph (taken within the last 6 months, meeting UAE specifications)
+Payment method (credit/debit card)
+1
+2
+4
+2. Check Renewal Eligibility
+UAE Nationals: You can renew your Emirates ID up to 6 months before expiry.
+Expatriates: You can renew your Emirates ID up to 1 month before expiry.
+The grace period after expiry is 30 days; after that, late fines may apply
+2
+4
+.
+3. Submit Your Renewal Application
+You have several options:
+Online: Visit the official ICP website (icp.gov.ae) or use the ICP mobile app. Navigate to the Emirates ID renewal section and fill in the required details
+2
+4
+.
+Typing Center: Visit an accredited typing center and submit your documents in person
+3
+.
+ICP Customer Happiness Center: For urgent renewals (Fawri service), visit a center directly
+3
+.
+4. Pay the Renewal Fees
+Fees depend on your nationality, visa type, and the validity period:
+1 Year: AED 170
+2 Years: AED 270
+3 Years: AED 370
+10 Years (Golden Visa): AED 1,075
+Urgent (24-hour) service: Additional AED 150
+2
+4
+5. Biometric Data (If Required)
+Most applicants do not need to update biometrics unless there have been significant changes (e.g., fingerprints).
+If required, you will be notified to visit an ICP center for biometric capture
+4
+.
+6. Track Your Application
+After submission, you will receive an SMS with your application status and expected delivery date.
+You can track your application online via the ICP website or app
+2
+4
+.
+7. Collect Your New Emirates ID
+Once your ID is ready, you will receive a notification with collection details.
+Collect your new Emirates ID from the designated Emirates Post office or ICP center
+4
+.
+Tips for a Smooth Renewal
+Use a recent photograph and ensure all documents are clear and readable.
+Double-check all information before submitting.
+Renew early to avoid fines and service interruptions.
+Only use the official ICP website or accredited centers to avoid scams
+4
+.
+References
+1
+: ICP Official Emirates ID Services – Federal Authority for Identity, Citizenship, Customs &amp; Port Security
+2
+: 9 Steps to Complete Your Emirates ID Renewal Easily in 2025 – Business Link UAE
+3
+: Emirates ID – UAE Government Portal
+4
+: How to Renew Emirates ID Online – Al Nukhba Service
+If you need further assistance or have a special case (such as lost or damaged ID), please let me know for more specific guidance.
+Sources
+Jaccard: 0.3392857142857143
+Semantic: 0.3392857142857143 expected [true] but found [false]
+	at tests.ai.AIComparisonTest.compareAIvsChatbotResponses(AIComparisonTest.java:84)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 34 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-UAskSuite-class-failed -->
+        </div> <!-- panel UAskSuite -->
+        <div panel-name="test-xml-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/hemantsharma/eclipse-workspace/AIProject/testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;UAskSuite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;parameter name=&quot;baseUrl&quot; value=&quot;https://govgpt.sandbox.dge.gov.ae/&quot;/&gt;
+  &lt;parameter name=&quot;language&quot; value=&quot;EN&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;listeners.TestListener&quot;/&gt;
+    &lt;listener class-name=&quot;listeners.RetryTransformer&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;AI vs Chatbot Comparison&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.ai.AIComparisonTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- AI vs Chatbot Comparison --&gt;
+&lt;/suite&gt; &lt;!-- UAskSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for UAskSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">AI vs Chatbot Comparison (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for UAskSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for UAskSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_UAskSuite');
+function tableData_UAskSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(1);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'compareAIvsChatbotResponses')
+data.setCell(0, 2, 'tests.ai.AIComparisonTest')
+data.setCell(0, 3, 22325);
+window.suiteTableData['UAskSuite']= { tableData: data, tableDiv: 'times-div-UAskSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 22 seconds</span>
+              <div id="times-div-UAskSuite">
+              </div> <!-- times-div-UAskSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for UAskSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-UAskSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ai.AIComparisonTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(https://govgpt.sandbox.dge.gov.ae/)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">compareAIvsChatbotResponses(EN)</span>
+                <span class="method-start">3643 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">26191 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
