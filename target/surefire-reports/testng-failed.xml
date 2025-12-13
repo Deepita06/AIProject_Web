@@ -2,7 +2,7 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [UAskSuite]" guice-stage="DEVELOPMENT" verbose="0">
   <parameter name="baseUrl" value="https://govgpt.sandbox.dge.gov.ae/"/>
-  <parameter name="language" value="EN"/>
+  <parameter name="language" value="AR"/>
   <listeners>
     <listener class-name="listeners.TestListener"/>
     <listener class-name="listeners.RetryTransformer"/>

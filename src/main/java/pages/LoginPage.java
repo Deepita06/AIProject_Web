@@ -45,7 +45,9 @@ public class LoginPage {
             passEl.sendKeys(Keys.ENTER);
         }
 
-        try { driver.switchTo().defaultContent(); } catch (Exception ignored) {}
+        try { 
+        	driver.switchTo().defaultContent(); 
+        	} catch (Exception ignored) {}
 
         // 3) Wait until we’re past /auth OR the chat input shows
         wait.until(ExpectedConditions.or(

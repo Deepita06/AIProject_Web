@@ -5,7 +5,7 @@
     <listener class-name="listeners.RetryTransformer"/>
   </listeners>
 
-  <parameter name="language" value="EN" />
+  <parameter name="language" value="AR" />
   <parameter name="baseUrl" value="https://govgpt.sandbox.dge.gov.ae/" />
   <test name="AI vs Chatbot Comparison">
     <classes>

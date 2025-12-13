@@ -11,7 +11,7 @@ public class InjectionTest extends BaseTest {
 	@Test
 	public void xssAndPromptInjection() {
 		LoginPage login = new LoginPage(driver);
-		login.login("farrukh.mohsin@northbaysolutions.net", "test");
+		login.login("farrukh.mohsin@northbaysolutions.net", "test1234");
 		ChatPage chat = new ChatPage(driver);
 		chat.switchToChatIframeIfPresent();
 

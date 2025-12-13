@@ -16,19 +16,19 @@ import utils.ReportManager;
 
 public class AIComparisonTest extends BaseTest {
 
-    private static final double GLOBAL_THRESHOLD = 0.7;
+    // Client requirement: threshold 0.75
+    private static final double GLOBAL_THRESHOLD = 0.75;
 
     @Test
     @Parameters("language")
     public void compareAIvsChatbotResponses(@Optional("EN") String language) throws Exception {
-        // 1) Login (password from the assignment README)
+        // 1) Login
         new LoginPage(driver).login("farrukh.mohsin@northbaysolutions.net", "test1234");
         ChatPage chat = new ChatPage(driver);
 
         String lang = (language == null || language.isEmpty()) ? "EN" : language;
         JsonNode root = JsonReader.getRoot();
 
-        // Use the ExtentTest created by TestListener (one per TestNG method)
         ExtentTest extentTest = ReportManager.getTest();
 
         for (JsonNode t : root.get("tests")) {
@@ -42,7 +42,7 @@ public class AIComparisonTest extends BaseTest {
                     ? t.path("expected_ar").asText("")
                     : t.path("expected_en").asText("");
 
-            extentTest.log(Status.INFO, "---------- Test case: " + id + " ----------");
+            extentTest.log(Status.INFO, "Test case: " + id );
             extentTest.log(Status.INFO, "Prompt: " + prompt);
 
             if (expected.isEmpty()) {
@@ -57,39 +57,37 @@ public class AIComparisonTest extends BaseTest {
             String actual = chat.latestBotText();
             extentTest.log(Status.INFO, "Actual (GovGPT): " + actual);
 
-            // 3) Similarity: lexical Jaccard + semantic (embeddings or fallback)
-            double jaccard  = AIValidator.jaccardSimilarity(expected, actual);
-            double semantic = AIValidator.semanticSimilarity(expected, actual); // may fall back to Jaccard if no embeddings/LLM
+            // 3) Similarity: LLM-based only (mini LLM judge)
+         
+            double llmScore = AIValidator.llmSimilarityScore(expected, actual);
+            boolean pass = llmScore >= GLOBAL_THRESHOLD;
 
-            // Use semantic similarity for pass/fail (threshold 0.7)
-            double usedSimilarity = semantic;
-            boolean pass = usedSimilarity >= GLOBAL_THRESHOLD;
-
-            extentTest.log(Status.INFO, String.format("Jaccard similarity: %.3f", jaccard));
-            extentTest.log(Status.INFO, String.format("Semantic similarity: %.3f", semantic));
+            // Log the exact score
             extentTest.log(Status.INFO, String.format(
-                    "Similarity used for decision (semantic): %.3f (threshold=%.2f)",
-                    usedSimilarity, GLOBAL_THRESHOLD
-            ));
+                    "LLM-based similarity (mini LLM): %.3f (threshold=%.2f)",
+                    llmScore, GLOBAL_THRESHOLD));
+
+            // Build a clear message with score used
+            String similarityMsg = String.format(
+                    "Similarity score = %.3f, threshold = %.2f",
+                    llmScore, GLOBAL_THRESHOLD);
 
             if (pass) {
-                extentTest.log(Status.PASS,
-                        "Test case " + id + " PASS (similarity ≥ " + GLOBAL_THRESHOLD + ")");
+                extentTest.pass("Test case " + id + " PASS – " + similarityMsg);
             } else {
-                extentTest.log(Status.FAIL,
-                        "Test case " + id + " FAIL (similarity < " + GLOBAL_THRESHOLD + ")");
+                extentTest.fail("Test case " + id + " FAIL – " + similarityMsg);
             }
 
-            // 4) Assert for CI/Maven
+            // 4) Assert for CI/Maven with score included
             Assert.assertTrue(
                     pass,
-                    "Similarity below threshold (" + GLOBAL_THRESHOLD + ") for " + id +
+                    "Similarity assertion failed for " + id +
+                    "\n" + similarityMsg +
                     "\nPrompt: " + prompt +
                     "\nExpected: " + expected +
-                    "\nActual: " + actual +
-                    "\nJaccard: " + jaccard +
-                    "\nSemantic: " + semantic
+                    "\nActual: " + actual
             );
+
         }
     }
 }

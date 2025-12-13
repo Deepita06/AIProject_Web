@@ -11,7 +11,6 @@ public class ChatPage {
     private final WebDriver driver;
     private final WebDriverWait wait;
 
-    // We start with this; if your input is different, we can adjust later
     private static final By INPUT = By.cssSelector(
             "div.is-empty.is-editor-empty[contenteditable='true'], " +
             "div[contenteditable='true'], " +

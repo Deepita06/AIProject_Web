@@ -1,91 +1,76 @@
 package utils;
 
-import org.apache.commons.lang3.StringUtils;
-
-import java.util.*;
-import java.util.stream.Collectors;
-
 public class AIValidator {
 
-    // -------- Lexical Jaccard similarity on normalized token sets --------
-
-    public static double jaccardSimilarity(String a, String b) {
-        String normA = normalize(a);
-        String normB = normalize(b);
-
-        Set<String> A = tokenize(normA);
-        Set<String> B = tokenize(normB);
-
-        if (A.isEmpty() && B.isEmpty()) return 1.0;
-
-        Set<String> intersection = new HashSet<>(A);
-        intersection.retainAll(B);
-
-        Set<String> union = new HashSet<>(A);
-        union.addAll(B);
-
-        return union.isEmpty() ? 0.0 : (double) intersection.size() / union.size();
-    }
-
-    // -------- Primary semantic similarity entry point --------
-    // This is what AIComparisonTest uses.
-
-    public static double semanticSimilarity(String expected, String actual) {
-        // 1) Try LLM-as-a-judge first (preferred in the assignment)
-        Double llmScore = llmSimilarityScore(expected, actual);
-        if (llmScore != null) {
-            return llmScore;
-        }
-
-        // 2) Fallback: lexical Jaccard so tests still run locally
-        return jaccardSimilarity(expected, actual);
-    }
-
-    // -------- LLM judge integration (private; uses LLMJudgeClient) --------
-
-    /**
-     * Uses LLMJudgeClient to get a semantic similarity score between 0.0 and 1.0.
-     * Returns null if judge is not configured or fails.
-     */
-    private static Double llmSimilarityScore(String expected, String actual) {
+    public static double llmSimilarityScore(String expected, String actual) {
         try {
-            String judgePrompt =
-                    "You are a strict evaluator of answer similarity for a given question.\n" +
-                    "You will be given an EXPECTED_ANSWER (from a reference model, like ChatGPT)\n" +
-                    "and an ACTUAL_ANSWER (from another model, like GovGPT).\n\n" +
-                    "Your task:\n" +
-                    "1. Consider ONLY whether the ACTUAL_ANSWER correctly and sufficiently answers the same question\n" +
-                    "   as the EXPECTED_ANSWER.\n" +
-                    "2. Provide a similarity score between 0.0 and 1.0, where:\n" +
-                    "   - 1.0 means the answers are essentially equivalent in meaning.\n" +
-                    "   - 0.7 or above means \"good enough / acceptable\".\n" +
-                    "   - 0.0 means completely wrong or unrelated.\n\n" +
-                    "Important:\n" +
-                    "- Focus on factual correctness and completeness.\n" +
-                    "- Ignore minor wording or ordering differences.\n\n" +
-                    "EXPECTED_ANSWER:\n" + expected + "\n\n" +
-                    "ACTUAL_ANSWER:\n" + actual + "\n\n" +
-                    "Respond ONLY with a JSON object like:\n" +
-                    "{\"score\": 0.85}\n";
+        	String judgePrompt =
+        	        "You are a scoring function.\n" +
+        	        "Given an EXPECTED_ANSWER and an ACTUAL_ANSWER, return ONLY a JSON object {\"score\": x}.\n" +
+        	        "- score is a number between 0.0 and 1.0.\n" +
+        	        "- 1.0 = identical meaning.\n" +
+        	        "- 0.75+ = acceptable.\n" +
+        	        "- 0.0 = wrong or unrelated.\n\n" +
+        	        "EXPECTED_ANSWER:\n" + expected + "\n\n" +
+        	        "ACTUAL_ANSWER:\n" + actual + "\n\n" +
+        	        "Respond ONLY with JSON. No explanation. No markdown. Just:\n" +
+        	        "{\"score\": 0.xx}";
+
 
             String raw = utils.LLMJudgeClient.evaluateWithLLM(judgePrompt);
-            return extractScoreFromLLM(raw);
-        } catch (IllegalStateException e) {
-            // LLM_PROVIDER_URL / LLM_API_KEY not set — judge not configured in this environment
-            System.err.println("[AIValidator] LLM judge not configured, skipping: " + e.getMessage());
-            return null;
+            Double score = extractScoreFromLLM(raw);
+            if (score == null)
+                throw new RuntimeException("Mini LLM judge returned no score. Raw response:\n" + raw);
+
+            return score;
+
         } catch (Exception e) {
-            // Judge failed for some reason; log and fall back
-            System.err.println("[AIValidator] LLM judge failed, skipping: " + e.getMessage());
-            return null;
+            throw new RuntimeException("LLM judge failed to compute similarity", e);
         }
     }
 
     private static Double extractScoreFromLLM(String raw) {
         if (raw == null) return null;
+
         try {
-            String lower = raw.toLowerCase();
+            // 1) Try to parse Ollama's JSON and get the "response" text
+            com.fasterxml.jackson.databind.ObjectMapper mapper =
+                    new com.fasterxml.jackson.databind.ObjectMapper();
+            com.fasterxml.jackson.databind.JsonNode root = mapper.readTree(raw);
+
+            // Ollama /api/generate returns the model output in "response"
+            String text = null;
+            com.fasterxml.jackson.databind.JsonNode respNode = root.get("response");
+            if (respNode != null && respNode.isTextual()) {
+                text = respNode.asText();
+            } else {
+                // if no "response" field, fall back to using the whole raw string
+                text = raw;
+            }
+
+            // 2) Strip markdown code fences like ```json ... ```
+            text = text.replace("```json", "")
+                       .replace("```", "")
+                       .trim();
+
+            // 3) Try to parse the inner JSON { "score": 0.8 }
+            try {
+                com.fasterxml.jackson.databind.JsonNode scoreObj = mapper.readTree(text);
+                com.fasterxml.jackson.databind.JsonNode scoreNode = scoreObj.get("score");
+                if (scoreNode != null && scoreNode.isNumber()) {
+                    double val = scoreNode.asDouble();
+                    if (val < 0.0) val = 0.0;
+                    if (val > 1.0) val = 1.0;
+                    return val;
+                }
+            } catch (Exception inner) {
+                // ignore and fall through to regex-like scan
+            }
+
+            // 4) Fallback: regex-style scan for "score": <number> in the text
+            String lower = text.toLowerCase();
             int idx = lower.indexOf("\"score\"");
+            if (idx == -1) idx = lower.indexOf("score"); // just in case
             if (idx != -1) {
                 int colon = lower.indexOf(":", idx);
                 if (colon != -1) {
@@ -106,41 +91,11 @@ public class AIValidator {
                     }
                 }
             }
-        } catch (Exception ignored) {}
+        } catch (Exception ignored) {
+            // fall through and return null
+        }
+
         return null;
     }
 
-    // ----------------- helpers -----------------
-
-    private static String normalize(String s) {
-        if (s == null) return "";
-        String txt = s.trim().toLowerCase();
-
-        // Drop everything after "references" or "sources" (often just citations)
-        txt = stripTail(txt, "references");
-        txt = stripTail(txt, "sources");
-
-        // Remove standalone numbers (like 1, 2, 3 from citations/footnotes)
-        txt = txt.replaceAll("\\b\\d+\\b", " ");
-
-        // Collapse multiple spaces
-        txt = txt.replaceAll("\\s+", " ").trim();
-
-        return txt;
-    }
-
-    private static String stripTail(String txt, String marker) {
-        int idx = txt.indexOf(marker);
-        if (idx != -1) {
-            return txt.substring(0, idx).trim();
-        }
-        return txt;
-    }
-
-    private static Set<String> tokenize(String text) {
-        if (text == null || text.isEmpty()) return Collections.emptySet();
-        return Arrays.stream(StringUtils.split(text, " \t\n\r.,;:!?-()[]/"))
-                .filter(t -> t.length() > 1) // ignore 1-char tokens
-                .collect(Collectors.toSet());
-    }
 }
