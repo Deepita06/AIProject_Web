@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="39.436" tests="1" errors="0" skipped="0" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="32.205" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="webdriver.chrome.driver" value="/Users/hemantsharma/.cache/selenium/chromedriver/mac-arm64/143.0.7499.42/chromedriver"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/lib"/>
-    <property name="sun.java.command" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/surefire/surefirebooter-20251214005946111_3.jar /Users/hemantsharma/eclipse-workspace/AIProject/target/surefire 2025-12-14T00-59-46_075-jvmRun1 surefire-20251214005946111_1tmp surefire_0-20251214005946111_2tmp"/>
+    <property name="sun.java.command" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/surefire/surefirebooter-20251214014012493_3.jar /Users/hemantsharma/eclipse-workspace/AIProject/target/surefire 2025-12-14T01-40-12_450-jvmRun1 surefire-20251214014012493_1tmp surefire_0-20251214014012493_2tmp"/>
     <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/test-classes:/Users/hemantsharma/eclipse-workspace/AIProject/target/classes:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-java/4.38.0/selenium-java-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-api/4.38.0/selenium-api-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.38.0/selenium-chrome-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.38.0/selenium-chromium-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.38.0/selenium-manager-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v140/4.38.0/selenium-devtools-v140-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.38.0/selenium-devtools-v141-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.38.0/selenium-edge-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.38.0/selenium-firefox-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-http/4.38.0/selenium-http-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.38.0/selenium-ie-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.38.0/selenium-remote-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/hemantsharma/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/hemantsharma/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hemantsharma/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-api/1.55.0/opentelemetry-api-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-context/1.55.0/opentelemetry-context-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-common/1.55.0/opentelemetry-common-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.55.0/opentelemetry-exporter-logging-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.55.0/opentelemetry-sdk-common-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.55.0/opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.55.0/opentelemetry-sdk-extension-autoconfigure-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.55.0/opentelemetry-sdk-trace-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.55.0/opentelemetry-sdk-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.55.0/opentelemetry-sdk-metrics-1.55.0.jar:/Users/hemantsharma/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.55.0/opentelemetry-sdk-logs-1.55.0.jar:/Users/hemantsharma/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-os/4.38.0/selenium-os-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.38.0/selenium-safari-driver-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-support/4.38.0/selenium-support-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.38.0/selenium-devtools-v142-4.38.0.jar:/Users/hemantsharma/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hemantsharma/.m2/repository/org/seleniumhq/selenium/selenium-json/4.38.0/selenium-json-4.38.0.jar:/Users/hemantsharma/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/hemantsharma/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/hemantsharma/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hemantsharma/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/hemantsharma/.m2/repository/io/github/bonigarcia/webdrivermanager/6.3.3/webdrivermanager-6.3.3.jar:/Users/hemantsharma/.m2/repository/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar:/Users/hemantsharma/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java/3.6.0/docker-java-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-core/3.6.0/docker-java-core-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-api/3.6.0/docker-java-api-3.6.0.jar:/Users/hemantsharma/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.6.0/docker-java-transport-httpclient5-3.6.0.jar:/Users/hemantsharma/.m2/repository/com/github/docker-java/docker-java-transport/3.6.0/docker-java-transport-3.6.0.jar:/Users/hemantsharma/.m2/repository/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar:/Users/hemantsharma/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar:/Users/hemantsharma/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.4.3/httpclient5-5.4.3.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.jar:/Users/hemantsharma/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar:/Users/hemantsharma/.m2/repository/org/slf4j/slf4j-simple/2.0.13/slf4j-simple-2.0.13.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/Users/hemantsharma/.m2/repository/com/squareup/okhttp3/okhttp/4.11.0/okhttp-4.11.0.jar:/Users/hemantsharma/.m2/repository/com/squareup/okio/okio/3.2.0/okio-3.2.0.jar:/Users/hemantsharma/.m2/repository/com/squareup/okio/okio-jvm/3.2.0/okio-jvm-3.2.0.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.6.20/kotlin-stdlib-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.6.20/kotlin-stdlib-common-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.6.20/kotlin-stdlib-jdk8-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.6.20/kotlin-stdlib-jdk7-1.6.20.jar:/Users/hemantsharma/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/hemantsharma/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar:/Users/hemantsharma/.m2/repository/io/reactivex/rxjava3/rxjava/3.0.4/rxjava-3.0.4.jar:/Users/hemantsharma/.m2/repository/org/reactivestreams/reactive-streams/1.0.3/reactive-streams-1.0.3.jar:/Users/hemantsharma/.m2/repository/org/freemarker/freemarker/2.3.30/freemarker-2.3.30.jar:/Users/hemantsharma/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hemantsharma/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/surefire/surefirebooter-20251214005946111_3.jar"/>
+    <property name="surefire.real.class.path" value="/Users/hemantsharma/eclipse-workspace/AIProject/target/surefire/surefirebooter-20251214014012493_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
@@ -58,66 +58,7 @@
     <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="compareAIvsChatbotResponses[EN](1)" classname="tests.ai.AIComparisonTest" time="23.761">
-    <failure message="Similarity assertion failed for emirates_id_renewal&#10;Similarity score = 0.010, threshold = 0.75&#10;Prompt: How to renew my Emirates ID?&#10;Expected: fcgfg ygyg&#10;Actual: Step-by-Step Guide: Renewing Your Emirates ID (2025)&#10;Renewing your Emirates ID is essential for uninterrupted access to government, banking, healthcare, and other services in the UAE. The process is now streamlined and can be completed online or at authorized centers. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently.&#10;1. Prepare Required Documents&#10;Before starting your application, ensure you have the following:&#10;Valid passport copy&#10;Current Emirates ID card (original)&#10;Valid UAE residency visa (for expatriates)&#10;Recent personal photograph (as per UAE specifications)&#10;Additional documents may be required based on your status (e.g., for children, special categories)&#10;1&#10;2&#10;3&#10;.&#10;2. Check Eligibility &amp; Timing&#10;UAE nationals: Can renew up to 6 months before expiry.&#10;Expatriates: Can renew 1 month before expiry.&#10;Renewal must be initiated within 30 days of expected [true] but found [false]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
-Similarity assertion failed for emirates_id_renewal
-Similarity score = 0.010, threshold = 0.75
-Prompt: How to renew my Emirates ID?
-Expected: fcgfg ygyg
-Actual: Step-by-Step Guide: Renewing Your Emirates ID (2025)
-Renewing your Emirates ID is essential for uninterrupted access to government, banking, healthcare, and other services in the UAE. The process is now streamlined and can be completed online or at authorized centers. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently.
-1. Prepare Required Documents
-Before starting your application, ensure you have the following:
-Valid passport copy
-Current Emirates ID card (original)
-Valid UAE residency visa (for expatriates)
-Recent personal photograph (as per UAE specifications)
-Additional documents may be required based on your status (e.g., for children, special categories)
-1
-2
-3
-.
-2. Check Eligibility & Timing
-UAE nationals: Can renew up to 6 months before expiry.
-Expatriates: Can renew 1 month before expiry.
-Renewal must be initiated within 30 days of expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.ai.AIComparisonTest.compareAIvsChatbotResponses(AIComparisonTest.java:82)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-	at org.testng.TestNG.runSuites(TestNG.java:1114)
-	at org.testng.TestNG.run(TestNG.java:1082)
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
-]]></failure>
+  <testcase name="compareAIvsChatbotResponses[EN](1)" classname="tests.ai.AIComparisonTest" time="22.319">
     <system-out><![CDATA[▶ TEST START: compareAIvsChatbotResponses
 [LoginPage] Clicked Log in link
 [ChatPage] Input found in default content
@@ -136,115 +77,66 @@ Searching the web
 [ChatPage] Interim/ignored text:
 Searching the web
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searching the web
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searching the web
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searching the web
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites, shortlisting results
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites, shortlisting results
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites, shortlisting results
+Searched 5 sites
 [ChatPage] Interim/ignored text:
-Searched 6 sites, shortlisting results
+Searched 5 sites, shortlisting results
 [ChatPage] Interim/ignored text:
-Searched 6 sites, shortlisting results
+Searched 5 sites, shortlisting results
+[ChatPage] Interim/ignored text:
+Searched 5 sites, shortlisting results
+[ChatPage] Interim/ignored text:
+Searched 5 sites, shortlisting results
+[ChatPage] Answer changed, waiting for it to stabilize...
 [ChatPage] Answer changed, waiting for it to stabilize...
 [ChatPage] BOT FINAL TEXT:
-Step-by-Step Guide: Renewing Your Emirates ID (2025)
-Renewing your Emirates ID is essential for uninterrupted access to government, banking, healthcare, and other services in the UAE. The process is now streamlined and can be completed online or at authorized centers. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently.
-1. Prepare Required Documents
-Before starting your application, ensure you have the following:
-Valid passport copy
-Current Emirates ID card (original)
-Valid UAE residency visa (for expatriates)
-Recent personal photograph (as per UAE specifications)
-Additional documents may be required based on your status (e.g., for children, special categories)
+Step-by-Step Guide: How to Renew Your Emirates ID
+Renewing your Emirates ID is a straightforward process that can be completed online or at a service center. Here’s a clear, step-by-step guide to help you through the renewal process:
+1. Check Your Eligibility & Timing
+UAE Nationals: You can renew your Emirates ID up to 6 months before it expires.
+UAE Residents (Expats): You can renew your Emirates ID up to 1 month before expiry
 1
-2
-3
+4
 .
-2. Check Eligibility & Timing
-UAE nationals: Can renew up to 6 months before expiry.
-Expatriates: Can renew 1 month before expiry.
-Renewal must be initiated within 30 days of
+2. Prepare Required Documents
+Before starting your application, ensure you have the following:
+Your current Emirates ID card
+Valid passport
+Valid UAE residency visa (for expats)
+Recent passport-sized photo (for children under 15 or if requested)
+Credit or debit card for payment
+1
+4
+3. Start Your Application Online
+Visit the official ICP website: icp.gov.ae
+Alternatively, download the
+Sources
+✓ TEST PASSED: compareAIvsChatbotResponses
 ]]></system-out>
     <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
-Dec 14, 2025 12:59:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Dec 14, 2025 1:40:20 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
-✗ TEST FAILED: compareAIvsChatbotResponses
-java.lang.AssertionError: Similarity assertion failed for emirates_id_renewal
-Similarity score = 0.010, threshold = 0.75
-Prompt: How to renew my Emirates ID?
-Expected: fcgfg ygyg
-Actual: Step-by-Step Guide: Renewing Your Emirates ID (2025)
-Renewing your Emirates ID is essential for uninterrupted access to government, banking, healthcare, and other services in the UAE. The process is now streamlined and can be completed online or at authorized centers. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently.
-1. Prepare Required Documents
-Before starting your application, ensure you have the following:
-Valid passport copy
-Current Emirates ID card (original)
-Valid UAE residency visa (for expatriates)
-Recent personal photograph (as per UAE specifications)
-Additional documents may be required based on your status (e.g., for children, special categories)
-1
-2
-3
-.
-2. Check Eligibility & Timing
-UAE nationals: Can renew up to 6 months before expiry.
-Expatriates: Can renew 1 month before expiry.
-Renewal must be initiated within 30 days of expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.ai.AIComparisonTest.compareAIvsChatbotResponses(AIComparisonTest.java:82)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-	at org.testng.TestNG.runSuites(TestNG.java:1114)
-	at org.testng.TestNG.run(TestNG.java:1082)
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
-Screenshot: test-output/screenshots/compareAIvsChatbotResponses_20251214_010025_013.png
 ]]></system-err>
   </testcase>
 </testsuite>

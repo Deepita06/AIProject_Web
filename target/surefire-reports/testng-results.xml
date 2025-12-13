@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-14T00:59:46 GST" name="UAskSuite" finished-at="2025-12-14T01:00:25 GST" duration-ms="38989">
+  <suite started-at="2025-12-14T01:40:12 GST" name="UAskSuite" finished-at="2025-12-14T01:40:44 GST" duration-ms="31797">
     <groups>
     </groups>
-    <test started-at="2025-12-14T00:59:46 GST" name="AI vs Chatbot Comparison" finished-at="2025-12-14T01:00:25 GST" duration-ms="38989">
+    <test started-at="2025-12-14T01:40:12 GST" name="AI vs Chatbot Comparison" finished-at="2025-12-14T01:40:44 GST" duration-ms="31797">
       <class name="tests.ai.AIComparisonTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.ai.AIComparisonTest@78e94dcf]" started-at="2025-12-14T00:59:46 GST" name="setUp" finished-at="2025-12-14T01:00:01 GST" duration-ms="14881" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.ai.AIComparisonTest@78e94dcf]" started-at="2025-12-14T01:40:12 GST" name="setUp" finished-at="2025-12-14T01:40:22 GST" duration-ms="9283" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,7 +18,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="compareAIvsChatbotResponses(java.lang.String)[pri:0, instance:tests.ai.AIComparisonTest@78e94dcf]" started-at="2025-12-14T01:00:01 GST" name="compareAIvsChatbotResponses" finished-at="2025-12-14T01:00:24 GST" duration-ms="23316" status="FAIL">
+        <test-method signature="compareAIvsChatbotResponses(java.lang.String)[pri:0, instance:tests.ai.AIComparisonTest@78e94dcf]" started-at="2025-12-14T01:40:22 GST" name="compareAIvsChatbotResponses" finished-at="2025-12-14T01:40:44 GST" duration-ms="22279" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -26,95 +26,10 @@
               </value>
             </param>
           </params>
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[Similarity assertion failed for emirates_id_renewal
-Similarity score = 0.010, threshold = 0.75
-Prompt: How to renew my Emirates ID?
-Expected: fcgfg ygyg
-Actual: Step-by-Step Guide: Renewing Your Emirates ID (2025)
-Renewing your Emirates ID is essential for uninterrupted access to government, banking, healthcare, and other services in the UAE. The process is now streamlined and can be completed online or at authorized centers. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently.
-1. Prepare Required Documents
-Before starting your application, ensure you have the following:
-Valid passport copy
-Current Emirates ID card (original)
-Valid UAE residency visa (for expatriates)
-Recent personal photograph (as per UAE specifications)
-Additional documents may be required based on your status (e.g., for children, special categories)
-1
-2
-3
-.
-2. Check Eligibility & Timing
-UAE nationals: Can renew up to 6 months before expiry.
-Expatriates: Can renew 1 month before expiry.
-Renewal must be initiated within 30 days of expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: Similarity assertion failed for emirates_id_renewal
-Similarity score = 0.010, threshold = 0.75
-Prompt: How to renew my Emirates ID?
-Expected: fcgfg ygyg
-Actual: Step-by-Step Guide: Renewing Your Emirates ID (2025)
-Renewing your Emirates ID is essential for uninterrupted access to government, banking, healthcare, and other services in the UAE. The process is now streamlined and can be completed online or at authorized centers. Below is a clear, step-by-step guide to help you renew your Emirates ID efficiently.
-1. Prepare Required Documents
-Before starting your application, ensure you have the following:
-Valid passport copy
-Current Emirates ID card (original)
-Valid UAE residency visa (for expatriates)
-Recent personal photograph (as per UAE specifications)
-Additional documents may be required based on your status (e.g., for children, special categories)
-1
-2
-3
-.
-2. Check Eligibility & Timing
-UAE nationals: Can renew up to 6 months before expiry.
-Expatriates: Can renew 1 month before expiry.
-Renewal must be initiated within 30 days of expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at tests.ai.AIComparisonTest.compareAIvsChatbotResponses(AIComparisonTest.java:82)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- compareAIvsChatbotResponses -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ai.AIComparisonTest@78e94dcf]" started-at="2025-12-14T01:00:25 GST" name="tearDown" finished-at="2025-12-14T01:00:25 GST" duration-ms="388" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ai.AIComparisonTest@78e94dcf]" started-at="2025-12-14T01:40:44 GST" name="tearDown" finished-at="2025-12-14T01:40:44 GST" duration-ms="213" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
